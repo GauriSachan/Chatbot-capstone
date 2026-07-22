@@ -1,0 +1,57 @@
+{
+  "greeting": {
+    "patterns": ["hello", "hi", "hey", "good morning", "good afternoon", "good evening", "greetings", "yo", "sup"],
+    "responses": [
+      "Hello! I'm your local RAG assistant. Ask me anything from the knowledge base.",
+      "Hi there! What would you like to know today?",
+      "Hey! I'm ready to help — ask away."
+    ]
+  },
+  "thanks": {
+    "patterns": ["thanks", "thank you", "thx", "appreciate it", "cheers"],
+    "responses": [
+      "You're welcome! Let me know if you have more questions.",
+      "Happy to help! Anything else you'd like to ask?",
+      "Anytime! Feel free to ask another question."
+    ]
+  },
+  "bye": {
+    "patterns": ["bye", "goodbye", "see you", "exit", "quit", "later"],
+    "responses": [
+      "Goodbye! Come back anytime you have questions.",
+      "See you later! Good luck with your project.",
+      "Bye for now!"
+    ]
+  },
+  "identity": {
+    "patterns": ["who are you", "what are you", "your name"],
+    "responses": [
+      "I'm a locally-run RAG (Retrieval-Augmented Generation) chatbot. I answer questions using only the documents in my local knowledge base — no internet connection needed.",
+      "I'm an offline assistant built for this capstone project. I search a local document collection to answer your questions."
+    ]
+  },
+  "capabilities": {
+    "patterns": ["what can you do", "help me", "how do you work"],
+    "responses": [
+      "I search a local folder of documents using TF-IDF text similarity, find the most relevant passage, and return it as an answer. Add your own .txt files to the data/ folder to expand what I know.",
+      "I retrieve answers from local text files — no internet or external API is used. Try asking a question related to the documents in the data/ folder."
+    ]
+  },
+  "fallback": {
+    "responses": [
+      "I couldn't find anything relevant to that in my local knowledge base. Try rephrasing, or add more documents to the data/ folder.",
+      "I don't have information on that in my current documents. Could you ask about something covered in the knowledge base?",
+      "That doesn't match anything in my local files closely enough. Try a different question, or expand the data/ folder with more content."
+    ]
+  },
+  "low_confidence_prefix": [
+    "I'm not fully sure, but here's the closest match I found:",
+    "This may not be exact, but the closest relevant information I found is:",
+    "I found something loosely related — here it is:"
+  ],
+  "high_confidence_prefix": [
+    "Here's what I found:",
+    "Based on my local documents:",
+    "According to the knowledge base:"
+  ]
+}

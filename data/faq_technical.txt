@@ -1,0 +1,14 @@
+What technology is used for retrieval?
+The retrieval component uses scikit-learn's TfidfVectorizer with English stopword removal and unigram/bigram features, combined with cosine similarity for ranking. This entire pipeline runs locally in Python with no downloaded model weights.
+
+Why TF-IDF instead of neural embeddings?
+TF-IDF was chosen because it requires no internet access, no pretrained model downloads, and no GPU. This satisfies the requirement of a fully offline, local-resources-only chatbot, which is ideal for a capstone project demo without dependency on external services.
+
+How is the confidence of an answer determined?
+Each retrieved passage receives a cosine similarity score between 0 and 1. Scores below 0.12 are treated as no match, and the chatbot returns a pre-typed fallback response. Scores at or above 0.30 are treated as high confidence and are shown with a confident prefix; scores in between are shown with a hedging prefix.
+
+Can the chatbot handle multiple documents?
+Yes. Every .txt file placed in the data folder is loaded, split into paragraph-level chunks, and indexed together. The chatbot can cite which file a given answer came from.
+
+What frameworks power the web interface?
+The web interface uses Flask for the backend server and a simple HTML, CSS, and JavaScript front end that sends chat messages to a /chat endpoint and displays the responses.

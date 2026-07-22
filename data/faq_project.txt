@@ -1,0 +1,11 @@
+What is this project intended for?
+This project is a starter template for a capstone assignment demonstrating a Retrieval-Augmented Generation chatbot that works entirely offline using local resources only.
+
+How do I present this in my capstone demo?
+Run the web interface with python app.py, open the local browser page, and ask questions related to the documents in the data folder. You can point out that no internet connection or external API key is required, since retrieval and response generation both happen locally.
+
+How do I customize the chatbot for my own topic?
+Replace or add .txt files inside the data folder with content about your chosen subject, such as a company policy manual, a class syllabus, or product documentation. The chatbot will automatically index whatever text files it finds there.
+
+Does this chatbot use any paid API keys?
+No. There are no API keys, no billing, and no external service calls anywhere in this project. Everything runs with the open-source scikit-learn library.
